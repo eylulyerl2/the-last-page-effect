@@ -1,0 +1,301 @@
+book_id,title,language_code,average_rating,ratings_count,text_reviews_count,publication_year,reviews_in_dataset
+11870085,The Fault in Our Stars,eng,4.26,2429317,129572,2012,20756
+2767052,"The Hunger Games (The Hunger Games, #1)",eng,4.34,4899965,142645,2008,18617
+7260188,"Mockingjay (The Hunger Games, #3)",eng,4.03,1743362,86946,2010,13536
+6148028,"Catching Fire (The Hunger Games, #2)",eng,4.3,1854746,80495,2009,11904
+13335037,"Divergent (Divergent, #1)",eng,4.23,1962813,68482,2012,10743
+41865,"Twilight (Twilight, #1)",en-US,3.57,3941381,90766,2006,10535
+15745753,Eleanor & Park,eng,4.11,537595,43120,2013,9590
+11235712,"Cinder (The Lunar Chronicles, #1)",eng,4.15,441530,36235,2012,9585
+9460487,"Miss Peregrine’s Home for Peculiar Children (Miss Peregrine’s Peculiar Children, #1)",en-US,3.89,641884,46665,,9557
+11735983,"Insurgent (Divergent, #2)",eng,4.07,849014,49228,2012,9207
+256683,"City of Bones (The Mortal Instruments, #1)",eng,4.12,1181693,43280,2007,8841
+16068905,Fangirl,eng,4.12,357140,31882,2013,8347
+16143347,We Were Liars,eng,3.85,284775,31690,2014,7359
+99561,Looking for Alaska,eng,4.08,804587,42454,2006,7335
+6186357,"The Maze Runner (Maze Runner, #1)",eng,4.03,745820,43087,2009,7011
+10507293,"The Selection (The Selection, #1)",en-US,4.15,530867,31715,2012,6962
+18710190,"Allegiant (Divergent, #3)",eng,3.63,472792,38709,2013,6935
+22628,The Perks of Being a Wallflower,eng,4.21,906322,40116,1999,6754
+28187,"The Lightning Thief (Percy Jackson and the Olympians, #1)",eng,4.23,1411728,40825,2006,5996
+18692431,"Everything, Everything",eng,4.1,154545,22363,2015,5806
+13206760,"Scarlet (The Lunar Chronicles, #2)",eng,4.3,200430,20333,2013,5701
+16101128,"The 5th Wave (The 5th Wave, #1)",eng,4.1,270771,22880,2013,5422
+1162543,"Breaking Dawn (Twilight, #4)",en-US,3.7,1078310,42587,2008,5414
+8306857,"Divergent (Divergent, #1)",eng,4.23,213680,25386,2011,5355
+6936382,"Anna and the French Kiss (Anna and the French Kiss, #1)",en-US,4.07,267364,20077,2010,5311
+7896527,"Throne of Glass (Throne of Glass, #1)",eng,4.23,295609,19673,2012,5301
+1217100,Thirteen Reasons Why,eng,4.02,465848,30726,,5299
+6442769,Paper Towns,en-US,3.88,472853,28613,2009,5231
+4374400,"If I Stay (If I Stay, #1)",en-US,3.96,516435,26819,,5206
+7735333,"Matched (Matched, #1)",eng,3.68,522712,28057,2010,5182
+7171637,"Clockwork Angel (The Infernal Devices, #1)",eng,4.33,502358,21398,2010,5128
+13206828,"Cress (The Lunar Chronicles, #3)",eng,4.46,170191,18007,2014,5127
+8490112,"Daughter of Smoke & Bone (Daughter of Smoke & Bone, #1)",eng,4.04,204609,17781,2011,4994
+49041,"New Moon (Twilight, #2)",eng,3.52,1161751,40992,2006,4953
+10194157,"Shadow and Bone (The Grisha, #1)",eng,4.05,143005,15493,2012,4777
+23437156,"Six of Crows (Six of Crows, #1)",eng,4.46,102183,15930,2015,4770
+3777732,"City of Glass (The Mortal Instruments, #3)",en-US,4.34,606729,19626,,4509
+11387515,Wonder (Wonder #1),eng,4.43,255461,31536,2012,4499
+1582996,"City of Ashes (The Mortal Instruments, #2)",eng,4.21,550237,19992,2008,4486
+18460392,All the Bright Places,eng,4.19,142495,19123,2015,4479
+16248068,"The Elite (The Selection, #2)",eng,4.02,242242,18615,2013,4477
+13206900,"Winter (The Lunar Chronicles, #4)",eng,4.49,106410,16152,2015,4450
+23395680,"Illuminae (The Illuminae Files, #1)",eng,4.31,48266,12094,2015,4294
+6339664,"Hush, Hush (Hush, Hush, #1)",en-US,3.99,457299,20227,2009,4182
+8755785,"City of Heavenly Fire (The Mortal Instruments, #6)",eng,4.48,183343,16908,2014,4150
+10429045,"Shatter Me (Shatter Me, #1)",eng,4.01,180738,15737,2011,4124
+6304335,"Beautiful Creatures (Caster Chronicles, #1)",eng,3.76,443213,18371,2009,4116
+15717943,"Hopeless (Hopeless, #1)",eng,4.33,194321,16800,2012,4044
+20613470,"Heir of Fire (Throne of Glass, #3)",eng,4.53,131440,13854,2014,4039
+428263,"Eclipse (Twilight, #3)",en-US,3.69,1146155,32909,2007,4010
+6752378,"City of Fallen Angels (The Mortal Instruments, #4)",en-US,4.16,348757,16536,2011,3906
+10025305,"Clockwork Prince (The Infernal Devices, #2)",eng,4.46,318750,15679,2011,3858
+17675462,"The Raven Boys (The Raven Cycle, #1)",eng,4.05,129139,13103,2012,3843
+12578077,"Obsidian (Lux, #1)",eng,4.23,168186,13428,2012,3836
+3236307,"Graceling (Graceling Realm, #1)",eng,4.1,287983,17085,2008,3709
+15749186,"To All the Boys I've Loved Before (To All the Boys I've Loved Before, #1)",eng,4.11,144832,13873,2015,3676
+18006496,"Queen of Shadows (Throne of Glass, #4)",eng,4.6,106182,12632,2015,3657
+22328546,"Red Queen (Red Queen, #1)",eng,4.08,205243,15360,2015,3647
+8492825,"Where She Went (If I Stay, #2)",en-US,4.05,196276,15970,2011,3572
+6487308,"Fallen (Fallen, #1)",en-US,3.74,402552,16254,2009,3537
+18798983,"The Wrath and the Dawn (The Wrath and the Dawn, #1)",eng,4.19,62133,10589,2015,3508
+8755776,"City of Lost Souls (The Mortal Instruments, #5)",eng,4.3,306686,14609,2012,3480
+7631105,"The Scorch Trials (Maze Runner, #2)",eng,3.93,312407,19547,2010,3430
+17878931,"Red Queen (Red Queen, #1)",eng,4.08,83885,11914,2015,3410
+20820994,I'll Give You the Sun,eng,4.13,150236,14230,2014,3408
+6482837,Before I Fall,eng,3.92,227617,15958,2010,3406
+7864437,"The Death Cure (Maze Runner, #3)",eng,3.77,229304,16995,2011,3119
+24770,"Uglies (Uglies, #1)",eng,3.86,457310,19388,2005,3076
+13262783,"Every Day (Every Day, #1)",eng,3.99,125243,13712,2012,3043
+32075671,The Hate U Give,eng,4.6,49663,10729,2017,3031
+49750,An Abundance of Katherines,eng,3.63,320815,16021,,2994
+345627,"Vampire Academy (Vampire Academy, #1)",en-US,4.14,253685,12342,,2984
+19547856,Simon vs. the Homo Sapiens Agenda,eng,4.26,61195,9769,2015,2963
+9593911,"Pandemonium (Delirium, #2)",eng,4.07,183654,12376,2012,2949
+23174274,"Glass Sword (Red Queen, #2)",eng,3.94,85150,10639,2016,2909
+6567017,"Will Grayson, Will Grayson",eng,3.83,243788,13330,2010,2875
+13104080,"Unravel Me (Shatter Me, #2)",eng,4.28,112628,10207,2013,2840
+9961796,"Lola and the Boy Next Door (Anna and the French Kiss, #2)",en-US,4.0,110284,9781,2011,2819
+17347389,"The Dream Thieves (The Raven Cycle, #2)",eng,4.27,79929,9392,2013,2815
+10576365,"The Darkest Minds (The Darkest Minds, #1)",eng,4.25,85877,10183,2012,2805
+9627755,"Isla and the Happily Ever After (Anna and the French Kiss, #3)",eng,4.1,74039,9255,2014,2772
+14061955,"Siege and Storm (The Grisha, #2)",eng,4.08,83588,8516,2013,2755
+22918050,"The Heir (The Selection, #4)",eng,3.85,116481,11690,2015,2742
+13188676,"Ignite Me (Shatter Me, #3)",eng,4.44,86673,10090,2014,2726
+23734628,Carry On,eng,4.19,46984,8692,2015,2712
+22489107,"Fairest (The Lunar Chronicles, #3.5)",eng,4.02,62251,9132,2015,2709
+27883214,"Caraval (Caraval, #1)",eng,3.96,37802,8198,2017,2696
+14290364,"Champion (Legend, #3)",eng,4.37,118599,11721,2013,2661
+20698530,"P.S. I Still Love You (To All the Boys I've Loved Before, #2)",eng,4.17,66898,9664,2015,2642
+18335634,"Clockwork Princess (The Infernal Devices, #3)",eng,4.59,167406,10423,2013,2628
+13414446,"Prodigy (Legend, #2)",eng,4.29,154008,11475,2013,2613
+693208,The Absolutely True Diary of a Part-Time Indian,eng,4.12,166021,17643,2007,2588
+28763485,The Sun Is Also a Star,eng,4.13,49947,9062,2016,2583
+6931356,The DUFF: Designated Ugly Fat Friend,en-US,3.86,140645,9339,2010,2578
+22299763,"Crooked Kingdom (Six of Crows, #2)",eng,4.62,51205,8674,2016,2576
+14061957,"Ruin and Rising (The Grisha, #3)",eng,4.17,60733,8098,2014,2553
+9593913,"Requiem (Delirium, #3)",eng,3.74,101976,10992,2013,2534
+11614718,"Delirium (Delirium, #1)",eng,3.99,262951,11993,2012,2505
+12812550,"Days of Blood & Starlight (Daughter of Smoke & Bone, #2)",en-CA,4.2,89235,8670,2012,2497
+17378527,"The Raven King (The Raven Cycle, #4)",eng,4.31,46114,8403,2016,2497
+6131164,"Clockwork Princess (The Infernal Devices, #3)",eng,4.59,69293,10861,2013,2485
+20560137,"An Ember in the Ashes (An Ember in the Ashes, #1)",eng,4.32,46145,7782,2015,2470
+764347,"Unwind (Unwind, #1)",eng,4.18,147134,13826,2007,2454
+439288,Speak,eng,4.0,367367,16886,2001,2436
+18635016,"The One (The Selection, #3)",eng,4.21,147298,10373,2014,2409
+18584855,Heartless,eng,4.06,37697,8260,2016,2407
+13047090,"Onyx (Lux, #2)",eng,4.33,113353,7997,2012,2398
+30183,"Marked (House of Night, #1)",en-US,3.79,364758,12092,,2397
+16069030,"The Winner's Curse (The Winner's Trilogy, #1)",eng,4.02,59102,7514,2014,2395
+11500217,"Angelfall (Penryn & the End of Days, #1)",en-US,4.18,74116,8104,2013,2347
+12700353,Me and Earl and the Dying Girl,en-US,3.58,85578,9420,2012,2339
+7686667,"Delirium (Delirium, #1)",eng,3.99,79175,9537,2011,2327
+8235178,"Across the Universe (Across the Universe, #1)",eng,3.78,95443,8173,2011,2324
+20821111,"The Young Elites (The Young Elites, #1)",eng,3.93,63611,8314,2014,2319
+6527740,"Last Sacrifice (Vampire Academy, #6)",eng,4.42,211325,9067,2010,2295
+17378508,"Blue Lily, Lily Blue (The Raven Cycle, #3)",eng,4.32,60122,7402,2014,2292
+15839984,"Cruel Beauty (Cruel Beauty Universe, #1)",eng,3.74,47543,7167,2014,2275
+24378015,"Never Never (Never Never, #1)",en-US,4.12,56002,8191,,2264
+2282133,"Frostbite (Vampire Academy, #2)",eng,4.3,259401,8597,2008,2235
+17383918,"Allegiant (Divergent, #3)",eng,3.63,53406,9200,2013,2234
+2802316,"Shadow Kiss (Vampire Academy, #3)",en-US,4.37,271882,8659,,2233
+9378297,"Anna Dressed in Blood (Anna, #1)",eng,3.96,74362,7485,2011,2228
+12127750,"The Mark of Athena (The Heroes of Olympus, #3)",eng,4.47,298181,12301,2012,2200
+10798416,The Statistical Probability of Love at First Sight,eng,3.79,90818,8391,2012,2187
+10626594,The Scorpio Races,eng,4.08,71647,9015,2011,2169
+26074181,"The Crown (The Selection, #5)",eng,3.8,69163,8663,2016,2160
+18189606,Since You've Been Gone,eng,4.19,62419,7700,2014,2155
+7824322,Between Shades of Gray,eng,4.36,90890,12538,2011,2136
+18705209,"The Blood of Olympus (The Heroes of Olympus, #5)",eng,4.42,115576,11014,2014,2129
+2118745,"The Knife of Never Letting Go (Chaos Walking, #1)",eng,3.96,102233,9484,2008,2127
+13138635,"These Broken Stars (Starbound, #1)",eng,3.93,45610,6408,2013,2114
+2120932,"The Battle of the Labyrinth (Percy Jackson and the Olympians, #4)",eng,4.39,519213,11849,2008,2089
+561456,"The Titan's Curse (Percy Jackson and the Olympians, #3)",eng,4.34,463156,11860,2007,2089
+7747374,"I Am Number Four (Lorien Legacies, #1)",en-US,3.94,257482,12187,2010,2075
+16131484,"The Infinite Sea (The 5th Wave, #2)",eng,3.94,80777,8292,2014,2070
+8525590,"Wither (The Chemical Garden, #1)",eng,3.81,85805,7201,,2053
+7791997,"Crescendo (Hush, Hush, #2)",en-US,4.07,229280,9260,2010,2033
+12127810,"The House of Hades (The Heroes of Olympus, #4)",eng,4.55,166160,10952,2013,2021
+18053060,"Dorothy Must Die (Dorothy Must Die, #1)",eng,3.84,46412,7293,2014,2016
+9520360,"The Son of Neptune (The Heroes of Olympus, #2)",eng,4.44,307188,11235,2011,1968
+5287473,"Hex Hall (Hex Hall, #1)",eng,3.96,111246,6854,2010,1965
+60510,"Poison Study (Study, #1)",eng,4.16,98319,7465,2007,1945
+13618440,"Dreams of Gods & Monsters (Daughter of Smoke & Bone, #3)",eng,4.23,49198,6752,2014,1944
+2914097,Paper Towns,en-US,3.88,145091,9533,2008,1943
+5996153,"Blood Promise (Vampire Academy, #4)",en-US,4.35,234405,7468,,1935
+12294652,My Life Next Door,eng,4.02,104370,7374,2012,1931
+11408650,"The Unbecoming of Mara Dyer (Mara Dyer, #1)",eng,4.09,86329,7238,2011,1916
+8709527,"Bloodlines (Bloodlines, #1)",en-US,4.22,142450,7057,2011,1913
+10194514,"Pushing the Limits (Pushing the Limits, #1)",eng,4.08,95584,6276,2012,1885
+16429619,"The Kiss of Deception (The Remnant Chronicles, #1)",eng,4.06,48503,6253,2014,1882
+12813630,The Coldest Girl in Coldtown,eng,3.86,38613,5691,2013,1872
+4268157,"Perfect Chemistry (Perfect Chemistry, #1)",eng,4.07,202115,9018,2008,1868
+4502507,"The Last Olympian (Percy Jackson and the Olympians, #5)",eng,4.5,398036,11783,2009,1847
+18243700,"The Assassin's Blade (Throne of Glass, #0.1-0.5)",eng,4.48,57264,5994,2014,1799
+15724396,"The Sword of Summer (Magnus Chase and the Gods of Asgard, #1)",eng,4.26,83801,7876,2015,1799
+19057,I Am the Messenger,en-US,4.09,94968,9971,,1775
+7664334,Amy & Roger's Epic Detour,eng,4.04,66850,5999,2010,1768
+3975774,"Evermore (The Immortals, #1)",en-US,3.59,232578,8736,,1758
+7488244,"Unearthly (Unearthly, #1)",en-US,4.05,102051,6617,2011,1744
+5821978,"The Summer I Turned Pretty (Summer, #1)",en-US,3.96,107037,7541,2009,1742
+12558285,"Splintered (Splintered, #1)",eng,3.96,38032,5655,2013,1723
+13496084,"Point of Retreat (Slammed, #2)",eng,4.3,109481,6855,2012,1689
+7937462,"The Short Second Life of Bree Tanner (Twilight, #3.5)",eng,3.51,147305,8939,2010,1686
+23305614,Finding Audrey,eng,3.82,40189,5684,2015,1684
+20983362,"Passenger (Passenger, #1)",eng,3.83,24413,4785,2016,1681
+24120519,"Library of Souls (Miss Peregrine's Peculiar Children, #3)",eng,4.15,62449,7218,2015,1665
+12954620,"Falling Kingdoms (Falling Kingdoms, #1)",eng,3.83,34003,4978,2012,1662
+9464733,Beauty Queens,eng,3.61,40387,5944,2011,1651
+7090447,"The Red Pyramid (Kane Chronicles, #1)",eng,4.07,239434,9981,2010,1650
+4502877,"Midnight Sun (Twilight, #1.5)",eng,4.03,138855,9247,2008,1640
+17399160,"Snow Like Ashes (Snow Like Ashes, #1)",eng,3.98,37025,4901,2014,1636
+13449693,"The Raven Boys (The Raven Cycle, #1)",eng,4.05,28055,5464,2013,1635
+7600924,Forbidden,eng,4.06,37918,6199,2010,1633
+8835379,"Ruby Red (Precious Stone Trilogy, #1)",en-US,4.13,63715,6077,2011,1627
+8591107,"The Unbecoming of Mara Dyer (Mara Dyer, #1)",en-US,4.09,38620,5689,2011,1592
+15844362,"The One (The Selection, #3)",eng,4.21,45571,6294,2014,1568
+8709523,"The Golden Lily (Bloodlines, #2)",en-US,4.36,87841,5551,2012,1563
+7740152,"Torment (Fallen, #2)",eng,3.89,177121,6705,2010,1560
+10429092,"The Girl of Fire and Thorns (Fire and Thorns, #1)",en-US,3.8,58738,5575,2011,1560
+28678119,"Paper Princess (The Royals, #1)",eng,4.06,38727,4795,2016,1559
+26252859,"The Hidden Oracle (The Trials of Apollo, #1)",eng,4.32,49842,6498,2016,1559
+25558608,"A Torch Against the Night (An Ember in the Ashes, #2)",eng,4.34,33614,5255,2016,1554
+10616322,"Allegiant (Divergent, #3)",eng,3.63,63318,7823,2013,1553
+9409458,"Forever (The Wolves of Mercy Falls, #3)",eng,3.91,86210,6674,2011,1545
+8475505,"Rebel Belle (Rebel Belle, #1)",eng,3.88,31045,4724,2014,1533
+13623150,"Destroy Me (Shatter Me, #1.5)",eng,4.27,47724,4913,2012,1533
+248704,It's Kind of a Funny Story,en-US,4.14,165059,8112,2007,1514
+12751687,"Finale (Hush, Hush, #4)",eng,4.22,109752,7055,2012,1513
+10215349,"The Immortal Rules (Blood of Eden, #1)",eng,4.1,53143,4755,2012,1500
+15283043,The Distance Between Us,eng,3.95,45779,5242,2013,1499
+16151178,The Sea of Tranquility,eng,4.34,54399,5922,2012,1498
+5152478,Wintergirls,eng,3.98,89072,7388,,1497
+12680907,"Bitterblue (Graceling Realm, #3)",eng,4.01,75984,6596,2012,1490
+544891,"Beastly (Beastly, #1; Kendra Chronicles, #1)",eng,3.84,151529,7460,2007,1484
+3432478,"The Forest of Hands and Teeth (The Forest of Hands and Teeth, #1)",eng,3.59,64879,6065,2009,1484
+17234658,"A Thousand Pieces of You (Firebird, #1)",eng,3.93,29643,4822,2014,1474
+17340050,"Losing Hope (Hopeless, #2)",eng,4.38,74421,5980,2013,1469
+15768409,"The Retribution of Mara Dyer (Mara Dyer, #3)",eng,4.13,37007,5381,2014,1465
+10637766,"Silence (Hush, Hush, #3)",eng,4.16,196160,6744,2011,1461
+17565845,"Panic (Panic, #1)",eng,3.56,40521,5309,2014,1454
+8709526,"The Indigo Spell (Bloodlines, #3)",eng,4.4,74512,5222,2013,1451
+38709,"Holes (Holes, #1)",eng,3.93,766680,14851,2000,1450
+7719245,"Paranormalcy (Paranormalcy, #1)",eng,3.91,80845,5282,2010,1448
+25689074,"Stars Above (The Lunar Chronicles, #4.5)",eng,4.27,31573,4834,2016,1444
+18140047,Love Letters to the Dead,eng,3.82,39826,5180,2014,1444
+11808950,"Sweet Evil (Sweet, #1)",eng,4.13,59632,4787,2012,1436
+9680718,"Half-Blood (Covenant, #1)",eng,4.16,61768,4695,2011,1433
+18126198,"Four: A Divergent Story Collection (Divergent, #0.1 - 0.4)",eng,4.09,100507,7026,2014,1429
+29844228,Thirteen Reasons Why,eng,4.02,75872,7545,2016,1422
+7741325,"Dash & Lily's Book of Dares (Dash & Lily, #1)",eng,3.82,55428,4944,2010,1417
+18304322,"Dumplin' (Dumplin', #1)",eng,3.87,23974,4392,2015,1413
+6408862,Stolen: A Letter to My Captor,eng,3.93,53255,6420,2009,1408
+20309175,My True Love Gave to Me: Twelve Holiday Stories,eng,3.73,22790,4214,2014,1407
+2536134,"Gone (Gone, #1)",eng,3.86,146938,8272,2008,1406
+24768,"Pretties (Uglies, #2)",eng,3.85,195561,8418,2005,1405
+15784909,"This Girl (Slammed, #3)",eng,4.18,59739,5355,2013,1405
+7842288,"Beautiful Darkness (Caster Chronicles, #2)",en-US,3.84,96320,5811,2010,1397
+20443207,"The Winner's Crime (The Winner's Trilogy, #2)",eng,4.16,33371,4451,2015,1395
+213753,"Life As We Knew It (Last Survivors, #1)",eng,3.89,95658,7834,2006,1387
+6604794,The Sky Is Everywhere,eng,4.03,63427,5746,,1387
+39988,Matilda,eng,4.29,446384,9084,,1387
+22232,"Stargirl (Stargirl, #1)",eng,3.75,241990,10972,2002,1379
+7747064,"The Iron Daughter (The Iron Fey, #2)",eng,4.13,94859,4724,2010,1373
+23299512,"This Savage Song (Monsters of Verity, #1)",eng,4.14,20328,3862,2016,1373
+23302416,Wonder,eng,4.43,116692,10175,2013,1351
+24529123,This Is Where It Ends,eng,3.64,26473,4765,2016,1348
+18593175,"Finding Cinderella (Hopeless, #2.5)",eng,4.29,42948,5059,2013,1339
+27774758,"An Ember in the Ashes (An Ember in the Ashes, #1)",eng,4.32,42009,4768,2016,1330
+9681214,"The Goddess Test (Goddess Test, #1)",eng,3.83,44897,4463,2011,1321
+10798418,Why We Broke Up,eng,3.49,41759,5554,2011,1316
+6050678,"Leviathan (Leviathan, #1)",en-US,3.91,70338,5642,,1315
+12432220,The False Prince (The Ascendance Trilogy #1),eng,4.23,51292,6661,2012,1314
+17838528,The Unexpected Everything,eng,4.06,20139,3766,2016,1299
+28194,"Inkheart (Inkworld, #1)",en-US,3.86,288143,8686,2005,1295
+16150830,"Never Fade (The Darkest Minds, #2)",eng,4.32,47679,4414,2013,1294
+28458598,When Dimple Met Rishi,eng,3.82,12551,3622,2017,1286
+9833184,"The Fiery Heart (Bloodlines, #4)",eng,4.39,50600,4544,2013,1285
+22910900,The Rest of Us Just Live Here,eng,3.75,25146,4252,2015,1285
+18660669,"Vampire Academy (Vampire Academy, #1)",eng,4.14,188515,5252,2013,1282
+23009402,Saint Anything,eng,4.05,36327,4619,2015,1270
+13455782,"Shatter Me (Shatter Me, #1)",eng,4.01,14847,3781,2012,1268
+8685612,"The Iron Queen (The Iron Fey, #3)",eng,4.24,83151,4315,2011,1264
+25454883,"Never Never: Part Three (Never Never, #3)",en-GB,3.48,27765,4425,2016,1257
+21414439,"Truthwitch (The Witchlands, #1)",eng,3.92,19128,3385,2016,1249
+24422492,"Never Never: Part Two (Never Never, #2)",eng,4.11,32240,4538,2015,1246
+18079804,"Half Bad (The Half Bad Trilogy, #1)",eng,3.8,27669,4098,2014,1244
+35247769,"Always and Forever, Lara Jean (To All the Boys I've Loved Before, #3)",eng,4.22,24518,4460,2017,1242
+51737,The Truth About Forever,en-US,4.13,181935,6880,2004,1240
+20958632,The Darkest Part of the Forest,eng,3.91,23986,3850,2015,1237
+30653853,The Upside of Unrequited,eng,4.04,14696,3482,2017,1233
+20443235,"The Winner's Kiss (The Winner's Trilogy, #3)",eng,4.28,24614,3858,2016,1232
+2800905,"The Summoning (Darkest Powers, #1)",eng,4.03,133998,5262,2008,1232
+18166936,The Strange and Beautiful Sorrows of Ava Lavender,eng,4.12,19366,4103,2014,1218
+18660447,The Fill-In Boyfriend,eng,3.92,33042,4165,2015,1217
+18879761,I Was Here,eng,3.78,39246,4565,2015,1217
+11300302,"Alice in Zombieland (White Rabbit Chronicles, #1)",eng,4.05,31117,4123,2012,1214
+11594257,"Under the Never Sky (Under the Never Sky, #1)",en-GB,4.0,75437,4605,2012,1211
+16131489,"The Last Star (The 5th Wave, #3)",eng,3.63,32334,4812,2016,1210
+162085,"Pretty Little Liars (Pretty Little Liars, #1)",en-US,3.9,158616,7094,,1206
+13324841,"Son (The Giver, #4)",eng,3.98,56031,6697,2012,1205
+9369720,"Passion (Fallen, #3)",eng,3.89,121654,5057,2011,1203
+8428064,"Demonglass (Hex Hall, #2)",eng,4.12,75795,4095,2011,1198
+9413044,"Everneath (Everneath, #1)",en-US,3.76,36536,3885,2012,1193
+23846013,"The Rose Society (The Young Elites, #2)",eng,4.1,29522,4318,2015,1184
+3213286,Let It Snow: Three Holiday Romances,eng,3.84,57785,4896,,1175
+7402393,Nightshade (Nightshade #1; Nightshade World #4),eng,4.03,69960,4297,2010,1174
+30226723,"King's Cage (Red Queen, #3)",eng,4.02,36923,4810,2017,1173
+11096647,"Flat-Out Love (Flat-Out Love, #1)",eng,4.01,48112,4677,2011,1172
+9659607,"The Iron Knight (The Iron Fey, #4)",eng,4.23,65383,4119,2011,1171
+15790873,"This Is What Happy Looks Like (This is What Happy Looks Like, #1)",eng,3.69,40926,4275,2013,1170
+13089710,"The Kill Order (Maze Runner, #0.5)",eng,3.69,99576,7056,2012,1160
+25486998,P.S. I Like You,eng,4.07,18718,3604,2016,1156
+8680278,"We'll Always Have Summer (Summer, #3)",en-US,4.17,69312,4671,2011,1140
+16034235,"Throne of Glass (Throne of Glass, #1)",eng,4.23,17954,3631,2013,1139
+307791,"The City of Ember (Book of Ember, #1)",eng,3.85,202775,8978,2003,1135
+13615258,"Free Four: Tobias Tells the Divergent Knife-Throwing Scene (Divergent, #1.5)",eng,4.18,82006,4597,2012,1132
+7137327,"Enclave (Razorland, #1)",eng,3.92,55903,4378,2011,1123
+9462812,"Die for Me (Revenants, #1)",eng,3.99,46354,3814,2011,1121
+9917938,"Blood Red Road (Dust Lands, #1)",eng,3.93,48461,4442,2011,1117
+19542841,More Happy Than Not,eng,4.1,15329,3319,2015,1106
+51738,Just Listen,en-US,4.06,204519,6553,,1102
+8709524,"Silver Shadows (Bloodlines, #5)",en-US,4.36,38984,3876,2014,1102
+26860475,"Twilight / Life and Death (Twilight, #1, 1.75)",eng,3.37,15818,3804,,1102
+13326831,"The Testing (The Testing, #1)",eng,4.05,39317,4898,2013,1102
+10959277,The Future of Us,eng,3.58,33512,4724,2011,1100
+12425532,"Of Poseidon (The Syrena Legacy, #1)",eng,4.04,39000,3861,2012,1094
+6448470,"Firelight (Firelight, #1)",en-US,3.88,52302,3893,2010,1092
+25203675,"The Star-Touched Queen (The Star-Touched Queen, #1)",eng,3.57,12803,3132,2016,1086
+22510983,"Girl Online (Girl Online, #1)",eng,3.77,38609,4818,2014,1084
+8709528,"The Ruby Circle (Bloodlines, #6)",eng,4.22,29938,3647,2015,1083
+11071466,Second Chance Summer,eng,4.16,32692,3795,2012,1080
+11366397,"The Program (The Program, #1)",eng,4.07,31398,4153,2013,1078
+17286849,Fangirl,eng,4.12,13223,3521,2013,1078
+6990472,"If I Stay (If I Stay, #1)",en-US,3.96,21304,3829,2010,1077
+13477676,"Forgive Me, Leonard Peacock",eng,3.93,28678,4063,2013,1074
+12394100,"Seraphina (Seraphina, #1)",eng,3.98,22383,3713,2012,1072
+10929432,"The Archived (The Archived, #1)",eng,4.02,17028,3123,2013,1072
+5664985,Along for the Ride,eng,4.07,155299,5571,2009,1071
+24765,"Specials (Uglies, #3)",eng,3.77,140761,6410,2006,1070
+9462795,"Starcrossed (Starcrossed, #1)",en-US,4.08,49981,4017,2011,1070
